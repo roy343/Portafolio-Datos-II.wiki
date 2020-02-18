@@ -36,7 +36,32 @@ Es una sección de la memoria que se comporta de forma LIFO (Last In First Out).
 
 * Numero de linea de la función llamada
 
-* Argumentos parámetros de la función llamada.
+* Argumentos parámetros de la función llamada
+
+Es stack administra la memoria por uno por lo cual es conveniente para el programador y transparente. Cuando un frame se extrae del stack, se libera todo el espacio automáticamente. 
+
+Hay un limite bien conocido de tamaño de variables, el enfoque de variables puede ayudar a entender mejor como funciona el stack.
+
+## Heap (Sección de ligado de memoria)
+
+No se maneja automáticamente por lo cual hay que tener cuidado
+
+* El programador debe interactuar directamente con el heap
+
+* Alojar memoria
+
+* Liberar memoria 
+
+* Cambiar el tamaño de la memoria
+
+Para que el programador pueda comunicarse con el heap se usa un API que facilita el lenguaje, en el caso de C:
+
+* malloc
+* calloc
+* realloc
+* free
+
+Se puede evitar usar el heap por facilidad pero esto limita al programador. Algunos lenguajes no permiten que se pueda manipular el heap. Sin la ayuda del heap no se pueden hacer estructuras de datos complejas.
 
 
 
