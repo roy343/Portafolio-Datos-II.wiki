@@ -38,4 +38,3 @@ Instrucciones elementales
 Notación Big0
 
 Las instrucciones siempre pueden tomar el mismo tiempo
-
