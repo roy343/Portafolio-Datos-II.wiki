@@ -8,9 +8,9 @@ Conquistar: Se resuelve cada problema por separado
 
 Juntar: Se conectan todas las partes para resolver el problema en general.
 
-**Backtracking**
+## Backtracking ##
 
-**Programación Dinámica**
+## Programación Dinámica ##
 
 Este método busca mejorar los tiempos de ejecución de una algoritmo.
 
