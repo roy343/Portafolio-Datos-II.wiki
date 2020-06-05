@@ -1,6 +1,6 @@
 Hay diferentes tipos 
 
-**Divide y vencerás**
+##Divide y vencerás##
 
 Dividir: Separar el problema en varios problemas más pequeños y fáciles de resolver
 
@@ -12,4 +12,9 @@ Juntar: Se conectan todas las partes para resolver el problema en general.
 
 **Programación Dinámica**
 
-Este método busca mejorar los tiempos de ejecución de una algoritmo
+Este método busca mejorar los tiempos de ejecución de una algoritmo.
+
+** Greedy Algorithms(Algoritmo voraz)*
+
+
+
