@@ -44,11 +44,47 @@ Todo esto es útil para poder determinar si un algoritmos sirve para ciertas oca
 
 # Instrucciones elementales #
 
-Las instrucciones elementales son instrucciones que toman el mismo tiempo en ser ejecutadas, sin importar el tamaño de la entrada. Se usan para calcular la complejidad en función a la entrada. Para esto es necesario contar la cantidad de veces que se ejecuta una función elemental. El objetivio es calcular tres funciones:
+Las instrucciones elementales son instrucciones que toman el mismo tiempo en ser ejecutadas, sin importar el tamaño de la entrada. Se usan para calcular la complejidad en función a la entrada. Para esto es necesario contar la cantidad de veces que se ejecuta una función elemental. El objetivo es calcular tres funciones:
 
 * Mejor de los casos: El tiempo que toma con la entrada optima.
 
 * Caso promedio: El tiempo que toma en base a todos las entradas posibles.
 
-* Peor de los casos: El tiempo que toma para la peor entrada posible.
+* Peor de los casos: El tiempo que toma para la peor entrada posible. 
+
+# Análisis Asintotico #
+
+En algunos casos contar no vale la pena por la naturaleza de la función. Para estos casos lo mejor es fijarse en en el crecimiento del algoritmo. Es necesario eliminar los términos que no afectan al crecimiento del algoritmo para que sea más fácil de calcular.
+
+Para el análisis asintotico hay tres notaciones: 
+
+* Big 0
+
+Indica el tiempo máximo que puede llegar a tener un algoritmo.
+
+* Big Ω
+
+Indica el tiempo mínimo de un algoritmo.
+
+# Crecimiento de cada función #
+
+# Bueno #
+* 1 constante
+* logn logaritmico
+* n lineal
+
+# Regular #
+
+* nlogn logaritmo lineal
+* n^2 polinomial
+
+# Malo #
+
+* 2^n exponencial
+* n! factorial
+
+
+
+
+
 
