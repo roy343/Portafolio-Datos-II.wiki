@@ -27,3 +27,9 @@ Cuando se trata de lidiar con obstáculos hay varias formas de hacerlo. Una de e
 Otro método es el object tracing, la cual se basa en el principio que si se necesita resolver un laberinto se debe seguir la pared que se encuentra a mano izquierda. Esto se traduce a ir directamente al objetivo y cuando se encuentre un obstáculo se selecciona una pared y se sigue hasta rodearla.
 
 El método Breadth-First se basa en la búsqueda de grafos. Se establecen un punto inicial y un punto final,desde el primer punto se revisan los que se encuentran a un salto de distancia. Si no se encuentra el punto final entonces vuelve a revisar las celdas que se encuentras a dos saltos de distancia, este proceso se repite hasta encontrar el objetivo y lo va a encontrar, sin embargo es muy poco eficiente.
+
+El método Distance-First Search asume la misma distancia entre movimientos, horizontales, verticales y diagonales.
+
+Better heuristic pathfindig: Basado en la menor distancia hacia el objetivo el algoritmo se encargara de tomar la mejor ruta procesando menos celdas, también tomara menos tiempo en calcular la ruta y tendrá la mejor ruta posible.
+
+A*: Es preciso y rápido, por esto es uno de los más usados en programación de vídeo juegos y es altamente configurable al tipo de mapa. Para esto toma el punto de inicio y lo agrega a una lista de elementos,. Luego verifica las celdas continuas que se pueden visitar y los agrega a la lista. Despues elimina el punto inical de la lista 
