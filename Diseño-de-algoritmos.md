@@ -35,11 +35,17 @@ Estos algoritmos buscan encuentran las soluciones más cercanas a lo optimo. Por
 
 Se basan en la teoría de la evolución para optimizar la solución de problemas.
 
-Estos algoritmos son algoritmos de búsqueda adaptables. Es una manera inteligente de usar la búsqueda aleatoria, aunque no es totalmente aleatoria. Usan información histórica para guiar la busqueda.
+Estos algoritmos son algoritmos de búsqueda adaptables. Es una manera inteligente de usar la búsqueda aleatoria, aunque no es totalmente aleatoria. Usan información histórica para guiar la búsqueda. Muchos conceptos se basan en la la evolución biológica. La representación de las soluciones es un array de bits que se le conoce como bit vectors, estos son eficientes y no consumen mucho espacio, se pueden usar para comprimir. 
+
+La estrategia a seguir con los algoritmos genéticos se puede resumir en empezar con una población inicial y se calcula la aptitud de cada individuo. Se seleccionan varios individuos en base a su aptitud. Luego, se toman los individuos seleccionados y se combinan para obtener nuevos individuos. Por ultimo con estos nuevos individuos se vuelve a repetir el proceso.
 
 ## Greedy Algorithms(Algoritmo voraz) ##
 
+Los algoritmos voraces construyen una solución con pequeños pasos, en cada paso se toma una decisión. El algoritmo toma la decisión que se vea mejor en el momento con la esperanza de que se llegue a la mejor solución en el momento. Este proceso permite que se llegue a una solución cercana a la optima de una manera rápida, sin embargo, no siempre llega a esta solución.
 
+##Algoritmos Probabilisticos ##
+
+Estos algoritmos dependen de números aleatorios para  decidir que hacer en el siguiente paso y poder llegar a una solución. Llegar a la solución optima toma mucho tiempo y recursos. Al ser aleatorios los tiempos de ejecución tienden a variar aun con el mismo valor de entrada.
 
 
 
